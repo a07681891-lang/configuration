@@ -1,0 +1,10 @@
+{
+  "sensitivitas": {
+    "Lihat Sekeliling": 300,
+    "Red Dot Sight": 200,
+    "2x Scope": 200,
+    "4x Scope": 200,
+    "Sniper Scope": 200,
+    "Tombol Kamera Bebas": 200
+  }
+}
